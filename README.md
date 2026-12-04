@@ -76,6 +76,7 @@ To improve problem-solving and data structures & algorithms skills.
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
 | [3033-modify-the-matrix](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3033-modify-the-matrix/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3346-maximum-frequency-of-an-element-after-performing-operations-i/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
@@ -370,6 +371,7 @@ To improve problem-solving and data structures & algorithms skills.
 | [1260-shift-2d-grid](https://github.com/Valartamizh/Leetcode_Problems/tree/main/1260-shift-2d-grid/) | Easy |
 | [1329-sort-the-matrix-diagonally](https://github.com/Valartamizh/Leetcode_Problems/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [3033-modify-the-matrix](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3033-modify-the-matrix/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
