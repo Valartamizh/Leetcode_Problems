@@ -1,19 +1,13 @@
 class Solution {
     public int[][] modifiedMatrix(int[][] matrix) {
-        int m = matrix.length;
-        int n = matrix[0].length;
-        int[] colMax = new int[n];
-        for (int j = 0; j < n; j++) {
-            int max = Integer.MIN_VALUE;
-            for (int i = 0; i < m; i++) {
-                max = Math.max(max, matrix[i][j]);
+        for (int j = 0; j < matrix[0].length; j++) {
+            int max = 0;
+            for (int i = 0; i < matrix.length; i++) {
+                max = Math.max(matrix[i][j], max);
             }
-            colMax[j] = max;
-        }
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+            for (int i = 0; i < matrix.length; i++) {
                 if (matrix[i][j] == -1) {
-                    matrix[i][j] = colMax[j];
+                    matrix[i][j] = max;
                 }
             }
         }
