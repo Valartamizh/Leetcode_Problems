@@ -119,6 +119,7 @@ To improve problem-solving and data structures & algorithms skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0068-text-justification](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0068-text-justification/) | Hard |
+| [0258-add-digits](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0258-add-digits/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0735-asteroid-collision](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0735-asteroid-collision/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Valartamizh/Leetcode_Problems/tree/main/1260-shift-2d-grid/) | Easy |
@@ -324,6 +325,7 @@ To improve problem-solving and data structures & algorithms skills.
 | [0009-palindrome-number](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0029-divide-two-integers](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0029-divide-two-integers/) | Medium |
 | [0070-climbing-stairs](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0070-climbing-stairs/) | Easy |
+| [0258-add-digits](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0258-add-digits/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0812-largest-triangle-area](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0812-largest-triangle-area/) | Easy |
 | [0877-stone-game](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0877-stone-game/) | Medium |
@@ -445,6 +447,7 @@ To improve problem-solving and data structures & algorithms skills.
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/Valartamizh/Leetcode_Problems/tree/main/0258-add-digits/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Valartamizh/Leetcode_Problems/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Valartamizh/Leetcode_Problems/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
